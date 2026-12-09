@@ -13,7 +13,7 @@ export default function Login() {
   }
   return (
     <div className="auth"><form className="box" onSubmit={submit}>
-      <div className="logo"><img src="/brand/logo.svg" alt="LENA GOLD" /></div>
+      <div className="logo"><img src="/brand/logo.webp" alt="LENA GOLD" /></div>
       <h1>Panel de administración</h1>
       {err && <div className="msg err">{err}</div>}
       <label className="f"><span>Correo electrónico</span><input type="email" required autoComplete="email" value={email} onChange={(e) => setEmail(e.target.value)} /></label>

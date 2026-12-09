@@ -1,7 +1,7 @@
 import type { SiteContent } from './types';
 
 export const DEFAULT_CONTENT: SiteContent = {
-  brand: { name: 'LENA GOLD', logo: '/brand/logo.svg', mono: '/brand/mono.svg', favicon: '' },
+  brand: { name: 'LENA GOLD', logo: '/brand/logo.webp', mono: '/brand/mono.webp', favicon: '' },
   theme: { gold: '#d4af37', goldLight: '#f3d98b', red: '#c1121f', bg: '#050404', serif: 'Playfair Display', sans: 'Jost' },
   announcement: { enabled: false, text: '', link: '' },
   nav: [

@@ -23,7 +23,7 @@ export default function Sidebar({ children, name, role, canEdit }: { children: R
     <div className="shell">
       <div className="mbar"><b style={{ letterSpacing: '.18em' }}>LENA GOLD</b><button onClick={() => setOpen(!open)} aria-label="Menú">☰</button></div>
       <aside className={'side' + (open ? ' open' : '')}>
-        <div className="brand"><img src="/brand/mono.svg" alt="" /><b>LENA GOLD</b></div>
+        <div className="brand"><img src="/brand/mono.webp" alt="" /><b>LENA GOLD</b></div>
         <L href="/admin" icon="home" label="Panel" />
         <L href="/admin/productos" icon="box" label="Productos" />
         <L href="/admin/categorias" icon="tag" label="Categorías" />
